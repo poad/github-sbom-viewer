@@ -18,14 +18,14 @@
     "@octokit/plugin-paginate-rest": "^16.0.0",
     "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1",
-    "hono": "^4.13.21",
+    "hono": "^4.13.22",
     "loaders.css": "^0.1.2"
   },
   "devDependencies": {
     "@aws-lambda-powertools/logger": "^2.37.0",
     "@octokit/types": "^18.0.0",
     "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.10",
     "aws-cdk": "^2.1149.0",
     "esbuild": "^0.28.2",
     "globals": "^17.14.0",
@@ -35,6 +35,6 @@
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
