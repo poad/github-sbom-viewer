@@ -27,18 +27,9 @@ minimumReleaseAgeExclude:
   - '@pnpm/exe.win32-arm64@12.26.0'
   - '@pnpm/exe.win32-x64@12.26.0'
 
-  - '@solidjs/compiler-darwin-arm64@2.0.0'
-  - '@solidjs/compiler-darwin-x64@2.0.0'
-  - '@solidjs/compiler-linux-arm64-gnu@2.0.0'
-  - '@solidjs/compiler-linux-x64-gnu@2.0.0'
-  - '@solidjs/compiler-wasm32-wasi@2.0.0'
-  - '@solidjs/compiler-win32-x64-msvc@2.0.0'
-  - '@solidjs/compiler@2.0.0'
-  - '@solidjs/router@2.0.0'
-  - '@solidjs/signals@2.0.4'
-  - '@solidjs/vite-plugin@3.0.1'
-  - '@solidjs/web@2.0.4'
-  - solid-js@2.0.4
+  - '@solidjs/signals@2.0.5'
+  - '@solidjs/web@2.0.5'
+  - solid-js@2.0.5
   - node@26.14.0
 
 overrides:
