@@ -28,7 +28,7 @@
     "@types/node": "^26.6.11",
     "aws-cdk": "^2.1149.0",
     "esbuild": "^0.28.2",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
     "oxlint-plugin-awscdk": "^1.0.4",
