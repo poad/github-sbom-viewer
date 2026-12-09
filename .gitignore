@@ -129,3 +129,5 @@ dist
 .yarn/install-state.gz
 .pnp.*
 github_pull_request.md
+
+.DS_Store
