@@ -283,8 +283,8 @@ importers:
         specifier: ^1.97.0
         version: 1.97.0(oxlint-tsgolint@7.0.2009)
       oxlint-plugin-awscdk:
-        specifier: ^1.0.5
-        version: 1.0.5(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
+        specifier: ^1.0.6
+        version: 1.0.6(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
       tsx:
         specifier: ^4.23.15
         version: 4.23.15
@@ -1021,8 +1021,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@rolldown/pluginutils@1.1.1':
-    resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
   '@solidjs/compiler-darwin-arm64@2.0.4':
     resolution: {integrity: sha512-RRhqp7t0qA2kVfD9oPDSO/KJzc9H0hdJJbboxOrZj2GHrhrjd2+zCZertHrgikenQPZOX+TnjfF5nquRR1daQw==}
@@ -1647,8 +1647,8 @@ packages:
       vite-plus:
         optional: true
 
-  oxlint-plugin-awscdk@1.0.5:
-    resolution: {integrity: sha512-J/vKWQfAEZ8uPDAIXBAkPnu4B0Jy3/zgGNvkf7ZWulU93rJMJCj6iUHEX8kajlFWPVw3lUXY26YcQaoaxPBsbQ==}
+  oxlint-plugin-awscdk@1.0.6:
+    resolution: {integrity: sha512-NhEm1o5GVeblY/jba9qCpf5PA+eb1syduEjtyTSQ2Jlvady0LVEBRnyxG7qyIYcNLpJK+ZrLGe2fgfVrWOsECQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       oxlint: ^1.69.0
@@ -1706,8 +1706,8 @@ packages:
     peerDependencies:
       seroval: ^1.8.0
 
-  seroval@1.9.0:
-    resolution: {integrity: sha512-i/AC8EzI3LzDwAsFSZagNXviWzaOu3WXm9s740209cC1QMURLgfu0FCDhzgY2M6IExuMgjBJJDvd9IxLL5BSiA==}
+  seroval@1.9.1:
+    resolution: {integrity: sha512-sbu29ChyHTsd9QlGijwu1O89KPToJWudE2rIZAjybMd7jfZv3ZeWG2XUxhmI6JZPQityPb6MI0c6NmfqYuNfKg==}
     engines: {node: '>=20'}
 
   solid-js@2.0.5:
@@ -1879,8 +1879,8 @@ packages:
     resolution: {integrity: sha512-sXcNcHOC51uPGF0P/D4NVtrkjSU2fNsm9iog4ZvZJsL3rjoDAzXZhkm2MWt1y+PUdggKAYVoMAIYcs78wJ51Cw==}
     engines: {node: '>=20'}
 
-  whatwg-url@17.3.0:
-    resolution: {integrity: sha512-KwOAJrpf+GTgBvcBQJcP38sMF0DsQKdwtG+TxM2pW44P6E5k0hDbWrDmyuJDIF0Uef0aQq0ZoJs+5oI+k8ddhg==}
+  whatwg-url@17.3.1:
+    resolution: {integrity: sha512-PjZzw+QY5MEyuQkR+i/QYIEUk7/27xBTibgmox/azhKrvn/UzcZrIIE3JvLl7KHCD3LmIvUmkbvdLlSbyLRbLw==}
     engines: {node: ^22.14.0 || >=24.0.0}
 
   why-is-node-running@3.2.1:
@@ -2317,7 +2317,7 @@ snapshots:
   '@rolldown/binding-win32-x64-msvc@1.4.0':
     optional: true
 
-  '@rolldown/pluginutils@1.1.1': {}
+  '@rolldown/pluginutils@1.1.2': {}
 
   '@solidjs/compiler-darwin-arm64@2.0.4':
     optional: true
@@ -2371,8 +2371,8 @@ snapshots:
   '@solidjs/web@2.0.5(solid-js@2.0.5)':
     dependencies:
       csstype: 3.2.4
-      seroval: 1.9.0
-      seroval-plugins: 1.9.0(seroval@1.9.0)
+      seroval: 1.9.1
+      seroval-plugins: 1.9.0(seroval@1.9.1)
       solid-js: 2.0.5
 
   '@tybys/wasm-util@0.10.5':
@@ -2504,7 +2504,7 @@ snapshots:
   data-urls@8.0.0:
     dependencies:
       whatwg-mimetype: 5.0.0
-      whatwg-url: 17.3.0
+      whatwg-url: 17.3.1
     transitivePeerDependencies:
       - '@noble/hashes'
 
@@ -2599,7 +2599,7 @@ snapshots:
       w3c-xmlserializer: 6.0.0
       webidl-conversions: 8.0.1
       whatwg-mimetype: 5.0.0
-      whatwg-url: 17.3.0
+      whatwg-url: 17.3.1
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - '@noble/hashes'
@@ -2704,7 +2704,7 @@ snapshots:
       '@oxfmt/binding-win32-ia32-msvc': 0.82.0
       '@oxfmt/binding-win32-x64-msvc': 0.82.0
 
-  oxlint-plugin-awscdk@1.0.5(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009)):
+  oxlint-plugin-awscdk@1.0.6(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009)):
     dependencies:
       corsa-oxlint: 1.15.0(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
       oxlint: 1.97.0(oxlint-tsgolint@7.0.2009)
@@ -2768,7 +2768,7 @@ snapshots:
   rolldown@1.4.0:
     dependencies:
       '@oxc-project/types': 0.161.0
-      '@rolldown/pluginutils': 1.1.1
+      '@rolldown/pluginutils': 1.1.2
     optionalDependencies:
       '@rolldown/binding-android-arm-eabi': 1.4.0
       '@rolldown/binding-android-arm64': 1.4.0
@@ -2791,17 +2791,17 @@ snapshots:
     dependencies:
       xmlchars: 2.2.0
 
-  seroval-plugins@1.9.0(seroval@1.9.0):
+  seroval-plugins@1.9.0(seroval@1.9.1):
     dependencies:
-      seroval: 1.9.0
+      seroval: 1.9.1
 
-  seroval@1.9.0: {}
+  seroval@1.9.1: {}
 
   solid-js@2.0.5:
     dependencies:
       '@solidjs/signals': 2.0.5
-      seroval: 1.9.0
-      seroval-plugins: 1.9.0(seroval@1.9.0)
+      seroval: 1.9.1
+      seroval-plugins: 1.9.0(seroval@1.9.1)
 
   source-map-js@1.3.0: {}
 
@@ -2918,7 +2918,7 @@ snapshots:
 
   whatwg-mimetype@5.0.0: {}
 
-  whatwg-url@17.3.0:
+  whatwg-url@17.3.1:
     dependencies:
       '@exodus/bytes': 1.16.0
       tr46: 7.0.0
