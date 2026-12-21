@@ -20,10 +20,10 @@
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
     "jsdom": "^31.3.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.3",
     "vitest": "^5.1.2"
   }
 }
