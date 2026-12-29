@@ -18,7 +18,7 @@
     "@octokit/plugin-paginate-rest": "^16.0.0",
     "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.8.1",
-    "hono": "^5.0.4",
+    "hono": "^5.0.5",
     "loaders.css": "^0.1.2"
   },
   "devDependencies": {
@@ -28,9 +28,9 @@
     "@types/node": "^26.6.12",
     "aws-cdk": "^2.1151.0",
     "esbuild": "^0.28.2",
-    "globals": "^17.15.0",
-    "oxfmt": "^0.83.0",
-    "oxlint": "^1.98.0",
+    "globals": "^17.15.1",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "oxlint-plugin-awscdk": "^1.0.6",
     "tsx": "^4.23.16",
     "typescript": "~7.0.2",
