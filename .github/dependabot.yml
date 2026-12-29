@@ -7,7 +7,7 @@ updates:
     allow:
       - dependency-type: all
     cooldown:
-      default-days: 3
+      default-days: 7
     rebase-strategy: auto
     assignees:
       - poad
@@ -27,7 +27,7 @@ updates:
       default-days: 7
     ignore:
       - dependency-name: typescript
-        versions: ~7.0.0
+        versions: ~7.1.0
     rebase-strategy: auto
     assignees:
       - poad
