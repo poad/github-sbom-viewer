@@ -256,8 +256,8 @@ importers:
         version: 0.1.2
     devDependencies:
       '@aws-lambda-powertools/logger':
-        specifier: ^2.37.0
-        version: 2.37.0
+        specifier: ^2.38.0
+        version: 2.38.0
       '@octokit/types':
         specifier: ^19.0.0
         version: 19.0.0
@@ -268,8 +268,8 @@ importers:
         specifier: ^26.6.12
         version: 26.6.12
       aws-cdk:
-        specifier: ^2.1151.0
-        version: 2.1151.0
+        specifier: ^2.1152.0
+        version: 2.1152.0
       esbuild:
         specifier: ^0.28.2
         version: 0.28.2
@@ -317,13 +317,13 @@ packages:
       - jsonschema
       - semver
 
-  '@aws-lambda-powertools/commons@2.37.0':
-    resolution: {integrity: sha512-YT+yg8u8EMU5szM0howYP7j3r/fIzDjuf8A8NWu8IK3rCHin+7q4A2b1vqkKQJRnQHFm6deSYVtf403eCIEFDg==}
+  '@aws-lambda-powertools/commons@2.38.0':
+    resolution: {integrity: sha512-3791xNU7NAafDoxuYtUDAcGt2U1LrFKOu7HrsRm3maEcigtE5ER96G6Iwp2yoWrP5JbZ4hKcOFpkAtcU/3ugqw==}
 
-  '@aws-lambda-powertools/logger@2.37.0':
-    resolution: {integrity: sha512-1Z+1AhvBlW5qIDcCwv4YjWXe/vRWge+ARxpawqgRdTbsyST4eClR8EridibjV/yC38VtsEMnZkZLuYkf8JD5/w==}
+  '@aws-lambda-powertools/logger@2.38.0':
+    resolution: {integrity: sha512-w8zt56XW1ZaldbHvP/gNW1cykAMVAXWPh4fbCjpe/9CA+BH7t5Ac5FCo+oO+HUiKQaGRFkCL+12ilVQPdjrOBg==}
     peerDependencies:
-      '@aws-lambda-powertools/jmespath': 2.37.0
+      '@aws-lambda-powertools/jmespath': 2.38.0
       '@middy/core': 4.x || 5.x || 6.x || 7.x
     peerDependenciesMeta:
       '@aws-lambda-powertools/jmespath':
@@ -1400,8 +1400,8 @@ packages:
       - yaml
       - mime-types
 
-  aws-cdk@2.1151.0:
-    resolution: {integrity: sha512-4oR/AQfajnFs5x69z/u6qgsimrG9Wv5feqjCqnhIbdojRqJKnAJBW8lqFgV/+7BWfptKlZyByM/3f33Dgy0D0A==}
+  aws-cdk@2.1152.0:
+    resolution: {integrity: sha512-3L3p2C0FC62rejd9jbJpPaUVxzrSMzCfDdCpNVe7JmNnxWfNfX+lwca9YIqEH7CJJaXXUnBmpvx6GHxM6QxDrQ==}
     engines: {node: '>= 22.0.0'}
     hasBin: true
 
@@ -2042,13 +2042,13 @@ snapshots:
 
   '@aws-cdk/cloud-assembly-schema@55.7.0': {}
 
-  '@aws-lambda-powertools/commons@2.37.0':
+  '@aws-lambda-powertools/commons@2.38.0':
     dependencies:
       '@aws/lambda-invoke-store': 0.3.0
 
-  '@aws-lambda-powertools/logger@2.37.0':
+  '@aws-lambda-powertools/logger@2.38.0':
     dependencies:
-      '@aws-lambda-powertools/commons': 2.37.0
+      '@aws-lambda-powertools/commons': 2.38.0
 
   '@aws/lambda-invoke-store@0.3.0': {}
 
@@ -2670,7 +2670,7 @@ snapshots:
       '@aws-cdk/cloud-assembly-schema': 55.7.0
       constructs: 10.8.1
 
-  aws-cdk@2.1151.0: {}
+  aws-cdk@2.1152.0: {}
 
   bcp-47-match@3.0.0: {}
 
